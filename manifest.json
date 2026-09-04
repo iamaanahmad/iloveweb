@@ -1,7 +1,7 @@
 {
   "update_url": "https://clients2.google.com/service/update2/crx",
   "manifest_version": 3,
-  "name": "Hoverify",
+  "name": "ILoveWeb",
   "description": "All-in-one browser extension to improve your web dev experience.",
   "homepage_url": "https://tryhoverify.com",
   "version": "3.0.81",
@@ -37,7 +37,7 @@
   "action": {
     "default_icon": "assets/icon32.png",
     "default_popup": "home.html",
-    "default_title": "Hoverify"
+    "default_title": "ILoveWeb"
   },
   "background": {
     "service_worker": "js/service-worker.js",
