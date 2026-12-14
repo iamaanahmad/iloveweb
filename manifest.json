@@ -5,7 +5,7 @@
   "description": "All-in-one browser extension to improve your web dev experience.",
   "homepage_url": "https://tryhoverify.com",
   "version": "3.0.81",
-  "author": "Himanshu Mishra",
+  "author": "Amaan Ahmad",
   "default_locale": "en",
   "icons": {
     "16": "assets/icon16.png",
