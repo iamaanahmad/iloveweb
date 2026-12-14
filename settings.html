@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings | ILoveWeb</title>
+<link rel="stylesheet" type="text/css" href="css/fonts.css">
+<link rel="stylesheet" type="text/css" href="css/global.css">
+<link rel="stylesheet" type="text/css" href="css/settings.css">
+</head>
+<body class="hbg-dark-800">
+<a class="skip-link" href="#main">Skip to settings</a>
+<header>
+<div class="container">
+<div class="brand"><img src="assets/icon48.png" alt=""><h1>Settings</h1></div>
+<a href="https://headwayapp.co/tryhoverify-changelog" target="_blank" rel="noopener noreferrer"><span>What's new</span></a>
+<button id="apply" class="hbg-blue-600" type="button"><div class="loader"><div></div><div></div><div></div><div></div></div><span>Apply</span></button>
+</div>
+</header>
+<main class="container" id="main">
+<nav class="toc" aria-label="Settings sections"><a href="#sec-tools">Tools</a><a href="#sec-inspector">Inspector</a><a href="#sec-eyedropper">Color Eyedropper</a><a href="#sec-assets">Assets</a><a href="#sec-backup">Backup</a></nav>
+
+<section aria-labelledby="sec-tools"><h2 id="sec-tools">Tools</h2>
+<div class="box hbr hbg-dark-700"><ul>
+<li><h3 id="tools_label">Show these tools in the menu</h3><div class="intend checks" role="group" aria-labelledby="tools_label"><div class="checkbox" id="tools_inspector"><div class="checkmark"></div><div class="check-info"><span class="check-title">Inspector</span></div></div><div class="checkbox" id="tools_color_eyedropper"><div class="checkmark"></div><div class="check-info"><span class="check-title">Color Eyedropper</span></div></div><div class="checkbox" id="tools_screenshot"><div class="checkmark"></div><div class="check-info"><span class="check-title">Capture</span></div></div><div class="checkbox" id="tools_responsive"><div class="checkmark"></div><div class="check-info"><span class="check-title">Responsive</span></div></div><div class="checkbox" id="tools_assets"><div class="checkmark"></div><div class="check-info"><span class="check-title">Assets</span></div></div><div class="checkbox" id="tools_debug"><div class="checkmark"></div><div class="check-info"><span class="check-title">Debug</span></div></div><div class="checkbox" id="tools_built_with"><div class="checkmark"></div><div class="check-info"><span class="check-title">Built With</span></div></div></div></li>
+<li><div class="parallel"><div class="row-text"><h3>Keyboard shortcuts</h3><p class="hint">Use Alt-based shortcuts to start tools without opening the menu.</p></div><div class="toggle" active="false" id="shortcuts"><div class="knob"></div></div></div></li>
+<li id="open_shortcuts" role="link" tabindex="0"><div class="parallel"><div class="row-text"><h3>Change shortcuts</h3><p class="hint">Opens the browser shortcuts page.</p></div><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></div></li>
+</ul></div></section>
+
+<section aria-labelledby="sec-inspector"><h2 id="sec-inspector">Inspector</h2>
+<div class="box hbr hbg-dark-700"><ul>
+<li style="display: none"><div class="parallel"><h3>Default mode</h3><select class="hbg-dark-800 hbr" id="mode" aria-label="Default mode"><option>Computed</option><option>Selector</option></select></div></li>
+<li><h3 id="view_label">Show in the inspector</h3><div class="intend checks" role="group" aria-labelledby="view_label"><div class="checkbox" id="view_pseudo"><div class="checkmark"></div><div class="check-info"><span class="check-title">Pseudo elements and classes</span></div></div><div class="checkbox" id="view_html_attribs"><div class="checkmark"></div><div class="check-info"><span class="check-title">HTML attributes</span></div></div><div class="checkbox" id="view_media"><div class="checkmark"></div><div class="check-info"><span class="check-title">Media queries</span></div></div><div class="checkbox" id="view_animations"><div class="checkmark"></div><div class="check-info"><span class="check-title">Keyframe animations</span></div></div></div></li>
+<li><h3 id="copy_label">Include when copying CSS</h3><div class="intend checks" role="group" aria-labelledby="copy_label"><div class="checkbox" id="copy_pseudo"><div class="checkmark"></div><div class="check-info"><span class="check-title">Pseudo elements and classes</span></div></div><div class="checkbox" id="copy_outer_html"><div class="checkmark"></div><div class="check-info"><span class="check-title">Outer html</span></div></div><div class="checkbox" id="copy_inner_html"><div class="checkmark"></div><div class="check-info"><span class="check-title">Outer with inner html</span></div></div><div class="checkbox" id="copy_media"><div class="checkmark"></div><div class="check-info"><span class="check-title">Media queries</span></div></div><div class="checkbox" id="copy_animations"><div class="checkmark"></div><div class="check-info"><span class="check-title">Keyframe animations</span></div></div></div></li>
+<li style="display: none"><div class="parallel"><div class="row-text"><h3>Persist hidden or removed elements</h3><p class="hint"></p></div><div class="toggle" active="false" id="trash_persist_changes"><div class="knob"></div></div></div></li>
+<li><div class="parallel"><div class="row-text"><h3>Hot reload</h3><p class="hint">Keep your edits after the page reloads.</p></div><div class="toggle" active="false" id="hot_reload"><div class="knob"></div></div></div></li>
+<li><div class="parallel"><div class="row-text"><h3>Inject in iframes</h3><p class="hint">Run the inspector inside embedded frames too.</p></div><div class="toggle" active="false" id="inject_iframes"><div class="knob"></div></div></div></li>
+</ul></div></section>
+
+<section aria-labelledby="sec-eyedropper"><h2 id="sec-eyedropper">Color Eyedropper</h2>
+<div class="box hbr hbg-dark-700"><ul>
+<li><div class="parallel"><div class="row-text"><h3><label for="zoom">Zoom</label></h3><p class="hint">Magnification of the picker loupe, 1 to 99.</p></div><input type="text" id="zoom" class="hbg-dark-800 hbr" value="5" maxlength="2" inputmode="numeric"></div></li>
+</ul></div></section>
+
+<section aria-labelledby="sec-assets"><h2 id="sec-assets">Assets</h2>
+<div class="box hbr hbg-dark-700"><ul>
+<li><div class="parallel"><div class="row-text"><h3><label for="sort_by">Sort by</label></h3></div><select id="sort_by" class="hbg-dark-800 hbr"><option>None</option><option>Name</option><option>Size</option></select></div></li>
+</ul></div></section>
+
+<section aria-labelledby="sec-backup"><h2 id="sec-backup">Backup</h2>
+<div class="box hbr hbg-dark-700"><div class="parallel backup"><p class="message">Import settings from a trusted source only.</p><div class="space"></div><button id="import_settings" class="hbg-purple-500" type="button"><div class="loader"><div></div><div></div><div></div><div></div></div><span>Import settings</span></button><button id="export_settings" class="hbg-blue-500" type="button"><div class="loader"><div></div><div></div><div></div><div></div></div><span>Export settings</span></button></div></div></section>
+
+<div class="version" id="version" role="contentinfo">Version</div>
+</main>
+<script type="text/javascript" src="js/settings/settings.js"></script>
+<script type="text/javascript" src="js/popup/a11y.js"></script>
+</body>
+</html>

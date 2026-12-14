@@ -1,0 +1,53 @@
+body{background:var(--hv-bg);color:var(--hv-text);font-size:15px;line-height:1.45}
+header{position:fixed;z-index:100;top:0;left:0;width:100%;height:64px;display:flex;align-items:center;color:#fff;backdrop-filter:blur(8px);background:rgba(20,21,27,.85);border-bottom:1px solid var(--hv-border)}
+header .container{padding:0 1rem;display:flex;align-items:center;gap:1rem}
+header .brand{display:flex;align-items:center;flex:1;gap:.75rem}
+header .brand img{width:32px;height:32px;border-radius:8px}
+header .brand h1{font-size:22px;font-weight:800}
+header a{color:var(--hv-muted);font-size:15px;text-decoration:underline;border-radius:4px}
+header a:hover{color:#fff}
+.container{width:100%;max-width:800px;margin:0 auto;padding:5rem 1rem 2rem}
+header .container{padding-top:0;padding-bottom:0}
+.toc{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.toc a{padding:.35rem .85rem;border:1px solid var(--hv-border);border-radius:99px;color:var(--hv-text);font-size:14px;font-weight:600;text-decoration:none;background:var(--hv-surface)}
+.toc a:hover{background:var(--hv-surface-3)}
+.container h2{color:var(--hv-text);font:800 18px Nunito,sans-serif;margin-top:2rem;scroll-margin-top:80px}
+.box{margin-top:.75rem;background:var(--hv-surface);border:1px solid var(--hv-border);border-radius:var(--hv-radius);overflow:hidden}
+.box ul li{padding:1rem 1.25rem;border-bottom:1px solid var(--hv-border)}
+.box ul li:last-child{border-bottom:0}
+.box ul li svg{width:20px;height:20px;color:var(--hv-muted)}
+.box ul li h3{color:var(--hv-text);font:700 16px Nunito,sans-serif;flex:1}
+.box ul li h3 label{font:inherit;cursor:pointer}
+.hint{margin:.1rem 0 0;color:var(--hv-muted);font-size:13px}
+.row-text{flex:1;min-width:0}
+.parallel{display:flex;align-items:center;gap:1rem}
+.parallel .message{font:600 14px Nunito,sans-serif;color:#ffd666;margin:0}
+.backup{padding:1rem 1.25rem;flex-wrap:wrap}
+.intend{margin-top:.75rem}
+.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:.25rem 1rem}
+.checks .checkbox{margin-top:0;padding:.5rem;border-radius:var(--hv-radius-sm)}
+.checks .checkbox:hover{background:var(--hv-surface-2)}
+.checkbox .checkmark{background:transparent;border:2px solid var(--hv-muted);width:20px;height:20px;flex:none}
+.checkbox .checkmark svg{width:14px;height:14px}
+.checkbox:hover .checkmark{background:transparent;border-color:#fff}
+.checkbox[active=true] .checkmark{background:var(--hv-accent);border-color:var(--hv-accent)}
+.checkbox .check-info{margin-left:.75rem}
+.checkbox .check-info .check-title{color:var(--hv-text);font:600 15px Nunito,sans-serif}
+select{width:160px;color:var(--hv-text);padding:.3rem .5rem;height:36px;border:1px solid var(--hv-border);font:600 15px Nunito,sans-serif;background:var(--hv-surface-2)}
+select option{background:var(--hv-bg)}
+input[type=text]{width:100px;color:var(--hv-text);padding:.3rem .5rem;text-align:center;height:36px;font:600 16px Nunito,sans-serif;border:1px solid var(--hv-border);background:var(--hv-surface-2)}
+input#device_name{width:160px}
+.toggle{width:44px;height:24px;border-radius:20rem;background:var(--hv-surface-3);border:2px solid var(--hv-muted);position:relative;cursor:pointer;flex:none;transition:background .15s ease,border-color .15s ease}
+.toggle .knob{position:absolute;width:16px;height:16px;background:#fff;border-radius:50%;top:2px;left:2px;transition:left .15s ease}
+.toggle[active=true]{background:var(--hv-accent);border-color:var(--hv-accent)}
+.toggle[active=true] .knob{left:22px}
+button{display:flex;align-items:center;justify-content:center;border:0;border-radius:var(--hv-radius-sm);height:38px;min-width:120px;padding:0 1rem;cursor:pointer;transition:filter .15s ease;color:#fff;font:inherit}
+button .loader{width:24px;height:24px;border-width:2px;display:none}
+button:hover{filter:brightness(1.12)}
+button span{font:700 15px Nunito,sans-serif;color:#fff;margin:0}
+.hbg-blue-600,.hbg-blue-500{background:var(--hv-accent)}
+.hbg-purple-500{background:#7c3aed}
+.version{text-align:center;margin-top:2rem;color:var(--hv-muted);font-size:14px}
+#open_shortcuts{cursor:pointer}
+#open_shortcuts:hover{background:var(--hv-surface-2)}
+@media (max-width:560px){.checks{grid-template-columns:1fr}}
