@@ -1,8 +1,8 @@
-# ILoveWeb
+﻿# ILoveWeb
 
 A browser extension of tools for web developers, free and open source. Inspect any element's CSS, pick colors, preview responsive layouts, download page assets, capture screenshots and debug page metadata without leaving the page.
 
-This repository also contains [`iloveweb-mcp`](iloveweb-mcp), an MCP server that gives AI coding agents the same kind of access to a live page.
+The companion project [`iloveweb-mcp`](https://github.com/iamaanahmad/iloveweb-mcp) is an MCP server that gives AI coding agents the same kind of access to a live page.
 
 ## Features
 
@@ -47,13 +47,12 @@ The extension is Manifest V3 and needs Chrome 88 or newer. It does not require a
 | `js/cs.js` | Content script injected into pages. |
 | `js/popup`, `js/settings`, `js/responsive`, `js/capture` | Popup, settings and tool pages. |
 | `*.html`, `css/` | Extension pages and styles. |
-| `iloveweb-mcp/` | MCP server for AI agents. |
 
 The JavaScript in `js/` is minified build output. If you have the original sources, adding them here will make contributing much easier.
 
 ## For AI agents
 
-`iloveweb-mcp` lets coding agents open a page in a real browser, find layout overflow, inspect the CSS that applies to an element, run accessibility and SEO checks, read console errors and take screenshots. See [its README](iloveweb-mcp/README.md).
+`iloveweb-mcp` lets coding agents open a page in a real browser, find layout overflow, inspect the CSS that applies to an element, run accessibility and SEO checks, read console errors and take screenshots. Install it from npm as `iloveweb-mcp`. See the [repository](https://github.com/iamaanahmad/iloveweb-mcp) for setup.
 
 ## License
 
